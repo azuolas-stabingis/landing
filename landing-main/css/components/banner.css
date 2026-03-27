@@ -1,0 +1,38 @@
+.banner {
+  background-image:
+    linear-gradient(rgba(18, 60, 64, 0.55), rgba(18, 60, 64, 0.35)),
+    url("../../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 140px 0;
+  color: white;
+}
+
+.banner h1 {
+  font-size: 56px;
+  max-width: 700px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.banner p {
+  font-size: 20px;
+  max-width: 620px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+@media (max-width: 900px) {
+  .banner {
+    padding: 100px 0;
+  }
+
+  .banner h1 {
+    font-size: 38px;
+  }
+
+  .banner p {
+    font-size: 18px;
+  }
+}

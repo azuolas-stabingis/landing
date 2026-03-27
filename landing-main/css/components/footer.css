@@ -1,0 +1,41 @@
+.footer {
+  background-color: #123c40;
+  color: white;
+  padding: 28px 0;
+}
+
+.footer-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.social-links {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  padding-left: 0;
+  margin: 0;
+}
+
+.social-links a {
+  color: white;
+  font-size: 22px;
+}
+
+.social-links a:hover {
+  color: #7ce3d6;
+}
+
+@media (max-width: 700px) {
+  .footer-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+}
